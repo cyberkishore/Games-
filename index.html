@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-wrapper">
+
+        <div class="top-bar">
+            <div>⭐ <span id="score">0</span></div>
+            <div>🏆 <span id="highScore">0</span></div>
+            <div>❤️ <span id="lives">3</span></div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="startScreen" class="screen">
+            <h1>CYBER RUNNER</h1>
+            <p>⚡ SURVIVE THE DIGITAL WORLD ⚡</p>
+            <button id="startBtn">START GAME</button>
+        </div>
+
+        <div id="gameOverScreen" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p>Your Score: <strong id="finalScore">0</strong></p>
+            <p>Best Score: <strong id="finalHighScore">0</strong></p>
+            <button id="restartBtn">PLAY AGAIN</button>
+        </div>
+
+        <div id="pauseScreen" class="screen hidden">
+            <h1>PAUSED</h1>
+            <button id="resumeBtn">RESUME</button>
+        </div>
+
+        <div class="controls">
+            <button id="leftBtn">◀</button>
+            <button id="pauseBtn">Ⅱ</button>
+            <button id="rightBtn">▶</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
